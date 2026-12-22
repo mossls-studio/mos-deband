@@ -1,0 +1,56 @@
+{
+  "category": {
+    "zh": "MOS 修复",
+    "en": "MOS Repair"
+  },
+  "name": {
+    "zh": "mos_去带",
+    "en": "mos_deband"
+  },
+  "description": {
+    "zh": "多迭代对称 4 抽头随机空间去色带（Deband）与 TPDF 抖动防断层插件，平滑消除 8-bit 梯度天空、深度图与压缩视频的色阶断层，同时保护文字与锐利边缘。",
+    "en": "Multi-iteration symmetric 4-tap stochastic spatial debanding with edge preservation and triangular-PDF (TPDF) dithering to eradicate 8-bit banding while keeping text and sharp edges intact."
+  },
+  "groups": {
+    "去色带": { "zh": "去色带", "en": "Deband" },
+    "抖动防断层": { "zh": "抖动防断层", "en": "Dithering" },
+    "输出": { "zh": "输出", "en": "Output" }
+  },
+  "params": {
+    "threshold": {
+      "name": { "zh": "阈值 (8-bit 色阶)", "en": "Threshold (8-bit Steps)" }
+    },
+    "radius": {
+      "name": { "zh": "采样半径 px", "en": "Radius px" }
+    },
+    "iterations": {
+      "name": { "zh": "迭代次数", "en": "Iterations" }
+    },
+    "edge_preserve": {
+      "name": { "zh": "边缘保护 %", "en": "Edge Preserve %" }
+    },
+    "dither_strength": {
+      "name": { "zh": "抖动强度", "en": "Dither Strength" }
+    },
+    "dither_bits": {
+      "name": { "zh": "抖动位深", "en": "Dither Bit Depth" },
+      "options": {
+        "zh": ["8 位 (8-bit)", "10 位 (10-bit)", "12 位 (12-bit)"],
+        "en": ["8-bit", "10-bit", "12-bit"]
+      }
+    },
+    "temporal_seed": {
+      "name": { "zh": "随时间变化随机种子", "en": "Temporal Seed" }
+    },
+    "output_mode": {
+      "name": { "zh": "输出模式", "en": "Output Mode" },
+      "options": {
+        "zh": ["处理结果", "差异放大 (×16)", "去带遮罩"],
+        "en": ["Result", "Amplified Diff (×16)", "Deband Mask"]
+      }
+    },
+    "mix": {
+      "name": { "zh": "总体混合 %", "en": "Mix %" }
+    }
+  }
+}
